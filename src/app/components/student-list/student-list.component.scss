@@ -1,0 +1,48 @@
+.list-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background-color: #f0f8ff;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+
+  h2 {
+    text-align: center;
+    color: #004d99;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+
+    th, td {
+      padding: 0.8rem;
+      border: 1px solid #ccc;
+      text-align: left;
+    }
+
+    th {
+      background-color: #cce0ff;
+    }
+
+    button {
+      padding: 0.4rem 0.8rem;
+      background-color: #cc0000;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+
+      &:hover {
+        background-color: #ff3300;
+      }
+    }
+  }
+
+  .no-data {
+    text-align: center;
+    color: #666;
+    margin-top: 2rem;
+  }
+}

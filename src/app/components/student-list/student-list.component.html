@@ -1,0 +1,22 @@
+<div class="list-container" *ngIf="students.length > 0; else noStudents">
+  <h2>Student List</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th><th>Age</th><th>Email</th><th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let student of students">
+        <td>{{ student.name }}</td>
+        <td>{{ student.age }}</td>
+        <td>{{ student.email }}</td>
+        <td><button (click)="deleteStudent(student.id)">Delete</button></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<ng-template #noStudents>
+  <p class="no-data">No students added yet.</p>
+</ng-template>

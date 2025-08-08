@@ -1,0 +1,48 @@
+<div class="form-container">
+  <h2>Add Student</h2>
+  <form (ngSubmit)="addStudent()" #studentForm="ngForm" novalidate>
+
+    <label for="name">Name</label>
+    <input
+      type="text"
+      id="name"
+      required
+      [(ngModel)]="name"
+      name="name"
+      #nameInput="ngModel"
+    />
+    <div *ngIf="nameInput.invalid && nameInput.touched" class="error">
+      Name is required.
+    </div>
+
+    <label for="age">Age</label>
+    <input
+      type="number"
+      id="age"
+      required
+      min="1"
+      [(ngModel)]="age"
+      name="age"
+      #ageInput="ngModel"
+    />
+    <div *ngIf="ageInput.invalid && ageInput.touched" class="error">
+      Valid age is required.
+    </div>
+
+    <label for="email">Email</label>
+    <input
+      type="email"
+      id="email"
+      required
+      [(ngModel)]="email"
+      name="email"
+      #emailInput="ngModel"
+    />
+    <div *ngIf="emailInput.invalid && emailInput.touched" class="error">
+      Valid email is required.
+    </div>
+
+    <button type="submit" [disabled]="studentForm.invalid">Add Student</button>
+  </form>
+
+</div>
